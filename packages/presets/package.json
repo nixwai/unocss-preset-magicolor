@@ -31,13 +31,13 @@
     "unocss": ">=66.8.0"
   },
   "dependencies": {
-    "@unocss/core": "~66.13.0",
-    "@unocss/preset-wind4": "~66.13.0",
-    "@unocss/rule-utils": "~66.13.0",
-    "magic-color": "^2.3.0"
+    "@unocss/core": "~66.14.0",
+    "@unocss/preset-wind4": "~66.14.0",
+    "@unocss/rule-utils": "~66.14.0",
+    "magic-color": "^2.4.0"
   },
   "devDependencies": {
-    "magic-string": "^1.4.5",
-    "unocss": "~66.13.0"
+    "magic-string": "^1.5.1",
+    "unocss": "~66.14.0"
   }
 }

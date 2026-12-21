@@ -33,8 +33,8 @@ function updateValue(event: Event) {
 <style scoped>
 .code-block {
   overflow-wrap: normal;
-  scrollbar-color: rgb(163 163 163 / 70%) transparent;
   tab-size: 2;
+  scrollbar-color: rgb(163 163 163 / 70%) transparent;
 }
 
 .code-block::-webkit-scrollbar-track,

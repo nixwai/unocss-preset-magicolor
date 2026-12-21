@@ -41,7 +41,7 @@ export function toOklch(cssColor?: CSSColorValue) {
 
   return {
     type: 'oklch',
-    components: [oklchColor[0] / 100, oklchColor[1], oklchColor[2]],
+    components: [(oklchColor[0] as number) / 100, oklchColor[1], oklchColor[2]],
     alpha: cssColor.alpha,
   };
 }
